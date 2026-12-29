@@ -64,3 +64,10 @@
 .bird-garden::before{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;
   background:linear-gradient(to top,#fff 0%,rgba(255,255,255,.92) 45%,rgba(255,255,255,0) 100%)}
 body{padding-bottom:120px}
+/* ?birds — full-detail species gallery */
+.bird-garden.is-gallery{inset:0;height:auto;pointer-events:auto;overflow:auto;background:#fff;touch-action:pan-y;user-select:none;cursor:grab}
+.bird-garden.is-gallery:active{cursor:grabbing}
+.bird-garden.is-gallery::before{display:none}
+.bird-gallery-label{position:absolute;z-index:2;margin:0;transform:translateX(-50%);text-align:center;font-size:var(--t-meta);white-space:nowrap;pointer-events:none}
+.bird-gallery-label i{display:block;color:var(--muted)}
+.bird-gallery-close{position:fixed;z-index:3;top:14px;right:20px;font-size:26px;line-height:1;text-decoration:none;color:inherit}
